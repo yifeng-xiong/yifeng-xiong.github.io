@@ -9,7 +9,7 @@ redirect_from:
 
 I'm a third-year [Computer Science](https://cs.ics.uci.edu/) PhD student at [University of California, Irvine](https://uci.edu/). My research interests include efficient learning, long-term memory, and reasoning for foundation models. I am very fortunate to be advised by [Prof. Xiaohui Xie](https://xhx.github.io/).
 
-You can find my CV here: [Yifeng's Curriculum Vitate](../assets/Yifeng_Xiong_Resume.pdf)
+You can find my CV here: [Yifeng's Curriculum Vitate](../assets/Yifeng_Xiong_Research_Resume.pdf)
 
 [Email](yifengx4@uci.edu) / [Github](https://github.com/Yuukino22) / [Google Scholar](https://scholar.google.com/citations?user=GP8K3jAAAAAJ&hl=en)
 
